@@ -1,7 +1,7 @@
 :root {
-  font-family: Inter, 'Segoe UI', Roboto, sans-serif;
-  color: #203b32;
-  background: #f8f7f1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1C1917;
+  background: #FAF8F5;
   color-scheme: light;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -28,6 +28,11 @@ textarea {
 
 button {
   touch-action: manipulation;
+}
+
+::selection {
+  background: #DCE7DE;
+  color: #1F4E3D;
 }
 
 #root {
